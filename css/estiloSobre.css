@@ -1,0 +1,211 @@
+/* Fundo do site */
+body {
+    background-image: url('../img/fundo8.avif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+    font-family: 'Bebas Neue', sans-serif;
+    color: black;
+    text-align: center;
+  }
+  .titulo{
+      color: rgb(245, 7, 245);
+  }
+  
+  /* Menu de navegação */
+  nav {
+    margin: 20px 0;
+  }
+  
+  nav a {
+    text-decoration: none;
+    color: gold;
+    background-color: #111;
+    font-weight: bold;
+    margin: 0 15px;
+    padding: 10px 15px;
+    border: 2px solid purple;
+    border-radius: 10px;
+    transition: background-color 0.3s, color 0.3s;
+  }
+  
+  nav a:hover {
+    background-color: black;
+    color: white;
+  }
+  
+  html{
+      scroll-behavior: smooth;
+  }
+  
+  /* Seções de conteúdo */
+  section {
+    margin: 40px auto;
+    max-width: 800px;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 12px;
+  }
+  
+  /*imagem geral*/
+  img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 20px;
+  }
+  
+  .botao-link{
+    display: inline-block;
+    background: linear-gradient(45deg, gold,orange);
+    color: black;
+    padding: 12px 24px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    box-shadow: 0 4px 8px rgba(255, 165, 0, 0.4);
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+  .botao-link:hover {
+    background: linear-gradient(45deg, orange, gold);
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(255, 140, 0, 0.6);
+  }
+  
+  .lista-container {
+      max-width: 600px;
+      margin: 40px auto;
+      background-color: beige;
+      border: 2px solid #5a2a82; 
+      border-radius: 12px;
+      padding: 25px 30px;
+      font-family: 'Bebas Neue', cursive;
+      color: #111; 
+      text-align: left;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+  
+    .lista-container h2 {
+      color: #5a2a82; 
+      font-size: 1.8rem;
+      margin-bottom: 25px;
+      border-bottom: 2px solid #5a2a82;
+      padding-bottom: 8px;
+      user-select: none;
+    }
+  
+    .lista-container ul.lista li.item-posicao img.center {
+    display: block;
+    margin: 1em auto; /* centraliza horizontalmente */
+    max-width: 150px;
+    width: 100%;
+    height: auto;
+    }
+  
+    .lista {
+      list-style: none;
+      padding-left: 0;
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+  
+    .lista > li {
+      margin-bottom: 30px;
+    }
+  
+    .lista > li > strong {
+      display: block;
+      font-size: 1.3rem;
+      color: #5a2a82; 
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+    }
+  
+    .lista ul {
+      list-style-type: disc;
+      padding-left: 22px;
+      color: #222;
+    }
+  
+    .lista ul li {
+      margin-bottom: 8px;
+    }
+    .lista h4{
+      text-align: center;
+    }
+    .lista ul.square{
+    list-style-type: square; 
+    margin-left: 1.5em;
+  }
+  
+  .item-posicao {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;       /* Permite que os itens quebrem linha em telas pequenas */
+    max-width: 600px;      /* Limita a largura máxima do container */
+  }
+  
+  .item-posicao img {
+    max-width: 150px;      /* Limite máximo de largura da imagem */
+    width: 100%;           /* Imagem ocupa 100% do seu contêiner */
+    height: auto;          /* Mantém proporção da imagem */
+    border-radius: 8px;
+    flex-shrink: 0;
+    object-fit: contain;   /* Evita distorção */
+  }
+  
+  .item-posicao-content {
+    flex-grow: 1;
+    min-width: 200px;      /* Para evitar que o texto fique muito apertado */
+  }
+  
+  .item-posicao-content strong {
+    font-size: 1.2rem;
+    color: #5a2a82;
+    display: block;
+    margin-bottom: 6px;
+  }
+  
+  /*rodape*/
+  .site-footer {
+    background-color: black;
+    color: gold;
+    text-align: center;
+    padding: 20px 10px;
+    font-family: 'Bebas Neue', sans-serif;
+    border-top: 2px solid purple;
+    margin-top: 40px;
+  }
+  
+  .footer-content {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .footer-content p {
+    margin: 10px 0;
+    font-size: 1rem;
+  }
+  
+  .footer-links {
+    margin-top: 10px;
+  }
+  
+  .footer-links a {
+    color: gold;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+  
+  .footer-links a:hover {
+    color: white;
+  }

@@ -1,0 +1,193 @@
+/* Fundo do site */
+body {
+  background-image: url('../img/fundo3.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+  font-family: 'Bebas Neue', sans-serif;
+  color: black;
+  text-align: center;
+}
+.titulo{
+    color: purple;
+}
+
+/* Menu de navegação */
+nav {
+  margin: 20px 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: gold;
+  background-color: black;
+  font-weight: bold;
+  margin: 0 15px;
+  padding: 10px 15px;
+  border: 2px solid purple;
+  border-radius: 10px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+nav a:hover {
+  background-color: black;
+  color: white;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+/* Seções de conteúdo */
+section {
+  margin: 40px auto;
+  max-width: 800px;
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/*imagem geral*/
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.criador-do-jogo{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: center;
+}
+.criador-do-jogo img{
+    max-width: 300px;
+    height: auto;
+    border-radius: 10px;
+}
+.criador-do-jogo .criadortexto {
+    flex: 1;
+    max-width: 600px;
+}
+
+.gif-menor{
+  width: 200px;
+  height: auto;
+}
+
+.botao-link{
+  display: inline-block;
+  background: linear-gradient(45deg, gold,orange);
+  color: black;
+  padding: 12px 24px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+  box-shadow: 0 4px 8px rgba(255, 165, 0, 0.4);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+.botao-link:hover {
+  background: linear-gradient(45deg, orange, gold);
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(255, 140, 0, 0.6);
+}
+
+/*rodape*/
+.site-footer {
+  background-color: black;
+  color: gold;
+  text-align: center;
+  padding: 20px 10px;
+  font-family: 'Bebas Neue', sans-serif;
+  border-top: 2px solid purple;
+  margin-top: 40px;
+}
+
+.footer-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.footer-content p {
+  margin: 10px 0;
+  font-size: 1rem;
+}
+
+.footer-links {
+  margin-top: 10px;
+}
+
+.footer-links a {
+  color: gold;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: white;
+}
+
+/*celular*/
+@media (max-width: 768px) {
+  body, html {
+    max-width: 100vw;
+    overflow-x: hidden;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  .lista-container, section, nav {
+    max-width: 100%;
+    width: 100%;
+    box-sizing: border-box;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 10px;
+    padding: 10px;
+    width: 100%; 
+    box-sizing: border-box;
+    justify-content: flex-start;
+    scroll-snap-type: x mandatory;
+  }
+
+  nav a {
+    flex: 0 0 auto;
+    min-width: 100px; 
+    margin: 0;
+    padding: 10px 15px;
+    white-space: nowrap;
+    border-radius: 8px;
+    scroll-snap-align: center;
+  }
+  .criador-do-jogo {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 0 10px;
+  }
+
+  .criador-do-jogo img {
+    max-width: 80%;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  .criador-do-jogo .criadortexto {
+    max-width: 100%;
+    text-align: center;
+  }
+}
+

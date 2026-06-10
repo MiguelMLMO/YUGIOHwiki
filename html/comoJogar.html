@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como Jogar</title>
+    <link rel="shortcut icon" href="../img/logo.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/estiloComoJogar.css">
+</head>
+<body>
+    <header>
+        <div class="titulo">
+        <h1>Como Jogar YU-GI-OH</h1>
+        </div>
+        <nav>
+            <a href="#Guia">Guia Completo</a>
+            <a href="#Baralho">Estrutura do Deck</a>
+            <a href="#Campo">Campo do Jogo</a>
+            <a href="#Fases">Fases do Turno</a>
+            <a href="#Posicao">Posições das Cartas</a>
+            <a href="#Invocações">Invocações</a>
+            <a href="../index.html" class="botao-link">Voltar</a>
+        </nav>
+    </header>
+    <main>
+        <section id="Guia">
+            <h2>Como Jogar Yu-Gi-Oh! — Guia Completo para Iniciantes</h2>
+            <p>
+                Yu-Gi-Oh! é um jogo de cartas estratégico em que dois jogadores se enfrentam com baralhos personalizados, buscando reduzir os Pontos de Vida (LP) do adversário de 8000 a 0 usando monstros, magias e armadilhas. A cada turno, os jogadores tomam decisões que exigem lógica, conhecimento de efeitos e controle de campo.
+            </p>
+        </section>
+
+        <section id="Baralho">
+            <h2>Estrutura do Deck</h2>
+            <div class="lista-container">
+  <h2>Para jogar, cada duelista deve ter:</h2>
+  <ul class="lista">
+    <li>
+      <strong>Main Deck (Baralho Principal):</strong>
+      <ul>
+        <li>De 40 a 60 cartas.</li>
+        <li>Contém Monstros, Magias e Armadilhas.</li>
+        <li>Você só pode ter 3 cópias de um mesmo card em seu deck.</li>
+      </ul>
+      <p>
+        Tente manter seu Deck próximo ao limite mínimo de 40 cartas. Em um Deck
+com muitas cartas é muito mais difícil comprar suas melhores cartas nos
+momentos em que você mais precisa. Este Deck é chamado de Deck Principal.
+      </p>
+    </li>
+    <li>
+      <strong>Extra Deck (Opcional):</strong>
+      <ul>
+        <li>Até 15 cartas.</li>
+        <li>Contém Monstros de Fusão, Synchro, e xyz</li>
+        <li>Essas cartas não contam para o limite minimo de 40 cartas</li>
+      </ul>
+    </li>
+  </ul>
+</div>
+        </section>
+
+        <section id="Campo">
+            <h2>Campo de Duelo</h2>
+            <p>O campo de duelo é dividido em zonas específicas. Cada jogador possui:</p>
+            <img src="../img/campo.jpg" alt="campo de duelo">
+            <div class="lista-container">
+  <ul class="lista">
+    <li>
+      <strong>Zonas de Monstros (5 espaços):</strong>
+      <ul>
+        <li>Onde você invoca os monstros para batalhar.</li>
+      </ul>
+    </li>
+    <li>
+      <strong>Zona de Magia e Armadilha (5 espaços):</strong>
+      <ul>
+        <li>Para ativar magias ou posicionar armadilhas.</li>
+      </ul>
+    </li>
+    <li>
+      <strong>Zona de Campo (1 espaços):</strong>
+      <ul>
+        <li>Apenas uma carta de campo por jogador (afeta ambos os jogadores).</li>
+      </ul>
+    </li>
+    <li>
+      <strong>Zona do Deck:</strong>
+      <ul>
+        <li>Onde ficam as cartas que você irá comprar.</li>
+      </ul>
+    </li>
+    <li>
+      <strong>Cemitério:</strong>
+      <ul>
+        <li>Onde vão cartas destruidas,descartadas ou utilizadas.</li>
+      </ul>
+    </li>
+    <li>
+      <strong>Extra deck:</strong>
+      <ul>
+        <li>Onde ficam monstros de invocação especial.</li>
+      </ul>
+    </li>
+  </ul>
+</div>
+        </section>
+
+        <section id="Fases">
+            <h2>Fases de Batalha</h2>
+            <p>Um duelo segue uma sequência de turnos que são divididos em fases:</p>
+            <img src="../img/faseBatalha.png" class="faseBatalha" alt="fases de batalha">
+            <div class="lista-container">
+  <ul class="lista">
+    <li>
+      <strong>Draw Phase:</strong>
+      <ul>
+        <li>Compre 1 carta.</li>
+      </ul>
+    </li>
+    <li>
+      <strong>Standby Phase:</strong>
+      <ul>
+        <li>Ativam-se certos efeitos (ex: cartas com manutenção).</li>
+      </ul>
+    </li>
+    <li>
+      <strong>Main Phase 1:</strong>
+      <ul>
+        <li>Invoca monstros, ativa magias e armadilhas, coloca cartas.</li>
+      </ul>
+    </li>
+    <li>
+  <strong>Battle Phase:</strong>
+  <ul>
+    <li>
+      Ataca os monstros ou pontos de vida do adversário.
+      <ul class="square">
+        <li><strong>Vitória Atk:</strong> Quando o monstro atacante possui Atk maior do que o do oponente, ele envia o do adversário para o cemitério e causa dano igual à diferença dos ataques.</li>
+        <li><strong>Empate Atk:</strong> Quando o monstro atacante e o monstro do oponente possuem o mesmo valor de Atk, ambos serão destruídos.</li>
+        <li><strong>Derrota Atk:</strong> Quando o monstro atacante possui Atk menor do que o do oponente, ele é destruído e recebe dano igual à diferença dos ataques.</li>
+      </ul>
+      <ul class="square">
+        <li><strong>Vitória Def:</strong> Quando o Atk do monstro atacante é maior do que a defesa do monstro do oponente, ele envia o do adversário para o cemitério, porém nenhum dos duelistas recebe dano.</li>
+        <li><strong>Empate Def:</strong> Quando o Atk do monstro atacante for igual à defesa do monstro adversário, nenhum dos dois é destruído e ninguém recebe dano.</li>
+        <li><strong>Derrota Def:</strong> Quando o Atk do monstro atacante é menor do que a Def do monstro do oponente, nenhum monstro é destruído, porém o atacante recebe dano igual à diferença entre o ataque e a defesa.</li>
+      </ul>
+    </li>
+    <li>Cada monstro pode atacar apenas uma vez por turno.</li>
+  </ul>
+</li>
+    <li>
+      <strong>Main Phase 2:</strong>
+      <ul>
+        <li>Outra chance de jogar cartas ou mudar posições.</li>
+        <li>A partir dessa fase não é mais possível atacar.</li>
+      </ul>
+    </li>
+    <li>
+      <strong>End Phase:</strong>
+      <ul>
+        <li>Encerra as jogadas e a vez é passada ao adversário.</li>
+      </ul>
+    </li>
+  </ul>
+</div>
+        </section>
+
+        <section id="Posicao">
+            <h2>Posições das Cartas</h2>
+            <h3>Monstros</h3>
+            <div class="lista-container">
+  <ul class="lista">
+    <h4>Monstros podem estar em diferentes modos de batalha:</h4>
+
+<li class="item-posicao">
+  <div class="item-posicao-content">
+    <strong>Posição de Ataque:</strong>
+    <ul>
+      <li>Carta na posição vertical.</li>
+      <li>Monstro virado para cima.</li>
+      <li>Pontuação de Atk passa a valer.</li>
+    </ul>
+  </div>
+  <img src="../img/cartaAtaque.webp" alt="Posição de Ataque">
+</li>
+
+<li class="item-posicao">
+  <div class="item-posicao-content">
+    <strong>Posição de Defesa:</strong>
+    <ul>
+      <li>Carta na posição horizontal.</li>
+      <li>Monstro virado para baixo.</li>
+      <li>Revela-se quando atacada ou virada pelo dono.</li>
+      <li>Pontuação de Def passa a valer.</li>
+    </ul>
+  </div>
+  <img src="../img/modoDefesa.webp" alt="Posição de Defesa para Baixo">
+</li>
+
+<li class="item-posicao">
+  <div class="item-posicao-content">
+    <strong>Posição de Defesa Virada para Cima:</strong>
+    <ul>
+      <li>Carta na posição horizontal.</li>
+      <li>Monstro virado para cima.</li>
+      <li>Pontuação de Def continua valendo</li>
+    </ul>
+  </div>
+  <img src="../img/defesaCima.png" alt="Posição de Defesa para Cima">
+</li>
+</ul>
+</div>
+            <h3>Mágicas e Armadilhas</h3>
+             <div class="lista-container">
+  <ul class="lista">
+    <h4>As cartas mágicas e armadilhas têm posições específicas que influenciam como e quando podem ser ativadas:</h4>
+<li class="item-posicao">
+    <div class="item-posicao-content">
+      <strong>Posição Virada para Cima:</strong>
+      <ul>
+        <li>Cartas mágicas podem ser ativas direto da mão.</li>
+        <li>Colocadas na posição vertical.</li>
+        <li>Efeito passa a estar ativo.</li>
+      </ul>
+      </div>
+      <img src="../img/spell-normal.webp" alt="Carta magica">
+</li>
+<li class="item-posicao">
+    <div class="item-posicao-content">
+      <strong>Posição Virada para Baixo:</strong>
+      <ul>
+        <li>Colocadas na posição vertical.</li>
+        <li>Cartas mágicas e armadilhas podem ser colocadas viradas para baixo.</li>
+        <li>Passam a ficar preparadas e podem ser ativadas (viradas) posteriormente.</li>
+      </ul>
+      </div>
+      <img src="../img/spellvirada.jpg" alt="Carta magica virada">
+</li>
+    <li>
+      <strong>Regras Importantes:</strong>
+      <ul>
+        <li>Cartas armadilhas não podem ser ativas diretamente da mão.</li>
+        <li>Cartas armadilhas sempre devem passar pelo menos um turno no campo antes de poderem ser ativadas.</li>
+        <li>Cartas mágicas rápidas podem ser ativadas a qualquer momento após estarem no campo.</li>
+      </ul>
+    </li>
+  </ul>
+</div>
+        </section>
+
+        <section id="Invocações">
+          <h2>Invocações</h2>
+          <p>
+            Existem diversas maneiras de trazer um monstro para o campo. Essas
+maneiras podem ser divididas em 2 grupos: ações que podem ser realizadas
+uma vez por turno e ações que podem ser realizadas várias vezes por turno.
+          </p>
+
+          <div class="lista-container">
+  <ul class="lista">
+<li class="item-posicao">
+    <div class="item-posicao-content">
+      <strong>Invocação Normal e Tributo:</strong>
+      <p>
+        Este é o jeito mais comum de Invocar um monstro. Simplesmente coloque o
+Card de Monstro da sua mão para o campo com a face para cima em Posição
+de Ataque. Todos os Monstros Normais e a maioria dos Monstros de Efeito (a
+não ser aqueles que têm alguma restrição especifica) podem ser Invocados
+dessa maneira.
+      </p>
+      <p>
+        Contudo, no caso de monstros de Nível 5 ou mais, você deve oferecer
+pelo menos 1 monstro que você controla como Tributo antes da Invocação
+Normal. Isso é conhecido como Invocação-Tributo. Monstros de Nível 5 ou
+6 requerem 1 Tributo e monstros de Nível 7 ou mais requerem 2 Tributos. Esse tipo de invocação pode ser realizado apenas uma vez por turno.
+      </p>
+      <p>
+        Em YU-GI-OH o nível do monstro é representado por estrelas <img src="../img/level.svg" class="level"> que ficam no canto superior direito, logo abaixo do nome da carta, e vão para o sentido esquerdo.
+      </p>
+      </div>
+      <img src="../img/level4.webp" alt="level 4" class="center">
+      <img src="../img/level6.jpg" alt="level 6" class="center">
+      <img src="../img/level7.png" alt="level 7" class="center">
+</li>
+  </ul>
+</div>
+
+<div class="lista-container">
+  <ul class="lista">
+  <li class="item-posicao">
+    <div class="item-posicao-content">
+      <strong>Invocação Fusão:</strong>
+      <p>
+       Os Monstros de Fusão possuem a cor roxa e
+ficam no seu Deck Adicional
+(não no seu Deck Principal).
+Você pode Invocá-los ao
+usar os monstros listados
+especificamente nos cards
+(chamados de Matérias de
+Fusão), combinando-os com
+um card de Invocação, como
+o card “Polimerização”.
+      </p>
+      <p>
+       Envie as Matérias de Fusão para o Cemitério, então
+pegue o Monstro de Fusão correto do seu Deck Adicional,
+coloque-o no campo com a face para cima em Posição
+de Ataque ou Posição de Defesa. Após isso, envie a carta de polimerização para o cemitério.
+      </p>
+      </div>
+      <img src="../img/materia1.webp" alt="materia1" class="center">
+      <img src="../img/polimerizacao.webp" alt="polimerização" class="center">
+      <img src="../img/materia2.webp" alt="materia2" class="center">
+      <img src="../img/fusao.jpg" alt="fusão" class="center">
+  </li>
+  </ul>
+</div>
+
+<div class="lista-container">
+  <ul class="lista">
+  <li class="item-posicao">
+    <div class="item-posicao-content">
+      <strong>Invocação Ritual:</strong>
+      <p>
+        Os Monstros de Ritual possuem a cor azul,podendo ser invocados por
+Invocação-Especial por meio de um Card
+de Magia de Ritual específico, além de um
+Tributo exigido. Os Cards de Monstros
+de Ritual ficam no seu Deck Principal e
+não podem ser Invocados a não ser que
+você possua todos os cards necessários
+na mão ou no campo ao mesmo tempo. 
+      </p>
+      <p>
+        Quando você tiver um Card de Magia de Ritual, juntamente com o Card de
+Monstro de Ritual correspondente, na sua mão, além dos Tributos exigidos
+(conforme listado no Card de Magia de Ritual), você pode ativar o Card de
+Magia de Ritual colocando-o na Zona de Magia & Armadilha.
+      </p>
+      <p>
+        Depois de enviar os monstros Tributo para o Cemitério,
+coloque o Card de Monstro de Ritual no campo com a face
+para cima em Posição de Ataque ou de Defesa. Após isso,
+coloque o Card de Magia de Ritual no Cemitério.
+      </p>
+      </div>
+      <img src="../img/materiagaia.jpg" alt="materia gaia" class="center">
+      <img src="../img/soldierspeel.webp" alt="speel" class="center">
+      <img src="../img/materiaelf.webp" alt="materia mago" class="center">
+      <img src="../img/lustersoldier.jpg" alt="soldier" class="center">
+  </li>
+  </ul>
+</div>
+
+<div class="lista-container">
+  <ul class="lista">
+  <li class="item-posicao">
+    <div class="item-posicao-content">
+      <strong>Invocação Sincro:</strong>
+      <p>
+        Os Monstros Sincro ficam no seu Deck
+Adicional, separados do Deck Principal.
+Você pode fazer uma Invocação-Especial de
+um Monstro Sincro para o campo simplesmente usando os Níveis
+dos seus monstros. Você pode Invocá-los
+por Invocação-Sincro do seu Deck Adicional
+ao enviar 1 monstro “Regulador” com a
+face para cima e um número qualquer de
+monstros não-Reguladores com a face
+para cima do seu lado do campo para o
+Cemitério. Quando a soma dos Níveis de
+todos esses monstros for exatamente igual
+ao Nível do Monstro Sincro, ele é Invocado.
+      </p>
+      <p>
+        Para realizar a invocação de
+um Monstro Sincro, você precisa de 1
+Regulador (procure a palavra “Regulador”
+ao lado do Tipo do Monstro). O monstro
+Regulador e os outros monstros com a
+face para cima usados são chamados de Matérias Sincro.
+A soma dos Níveis desses monstros é
+igual ao Nível do Monstro Sincro que
+você pode Invocar.
+      </p>
+      <p>
+        Depois de enviar as Matérias Sincro do campo para o Cemitério, pegue o
+Monstro Sincro do seu Deck Adicional e coloque-o no campo com a face para
+cima em Posição de Ataque ou com a face para cima em Posição de Defesa.
+      </p>
+      </div>
+      <img src="../img/sincro.png" alt="sincro" class="sincroxyz">
+  </li>
+  </ul>
+</div>
+
+<div class="lista-container">
+  <ul class="lista">
+  <li class="item-posicao">
+    <div class="item-posicao-content">
+      <strong>Invocação XYZ:</strong>
+      <p>
+        Monstros Xyz possuem a cor preta e têm um "Rank" em vez de um Nível. O Rank é indicado no canto superior esquerdo da carta e geralmente é representado por um número em forma de estrela. Este Rank determina quais monstros podem ser usados para a Invocação Xyz. Além disso, os monstros xyz ficam no deck adicional.
+      </p>
+      <p>
+        Para realizar a Invocação-Xyz de um Monstro Xyz, você precisa ter dois ou mais monstros no campo com o mesmo Nível (Ex: Um montro xYZ de nível 4 requer dois monstros de nível 4). Você empilha esses monstros (matérias) uns sobre os outros na mesma zona de monstros para criar o Monstro Xyz. O Nível total dos monstros usados deve corresponder ao Nível do Monstro Xyz que está sendo invocado. Após isso, pegue o Monstro Xyz do seu Deck Adicional e coloque-o sobre as Matérias XYZ empilhadas.
+      </p>
+      <p>
+        Muitos Monstros Xyz têm efeitos que podem ser ativados destacando uma ou mais matérias. Destacar uma matéria faz com que ela vá para o cemitério, sendo este o custo para ativar o efeito do Monstro Xyz ou para realizar certas ações.
+      </p>
+      </div>
+      <img src="../img/xyz.png" alt="xyz" class="sincroxyz">
+  </li>
+  </ul>
+</div>
+        </section>
+    </main>
+    
+    <footer class="site-footer">
+    <div class="footer-content">
+    <p>&copy; 2025 YU-GI-OH WIKI — Todos os direitos reservados.</p>
+    <div class="footer-links">
+      <a href="#">Sobre os criadores</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
